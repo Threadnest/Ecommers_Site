@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopEase - E-Commerce</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+transition:0.3s;
+}
+
+/* DARK MODE TOGGLE */
+#dark-toggle{
+display:none;
+}
+
+body{
+background:#f4f4f4;
+}
+
+#dark-toggle:checked ~ .container{
+background:#121212;
+color:white;
+}
+
+#dark-toggle:checked ~ .container .card{
+background:#1e1e1e;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+color:white;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+}
+
+.dark-btn{
+background:white;
+color:black;
+padding:5px 10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:60px;
+background:linear-gradient(to right,orange,red);
+color:white;
+}
+
+/* PRODUCTS */
+.products{
+padding:40px;
+text-align:center;
+}
+
+.product-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+}
+
+.card button{
+margin-top:10px;
+padding:8px;
+background:red;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<input type="checkbox" id="dark-toggle">
+
+<div class="container">
+
+<header>
+<div>ShopEase</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="login.html">Logout</a>
+</nav>
+
+<label for="dark-toggle" class="dark-btn">🌙</label>
+</header>
+
+<div class="hero">
+<h1>Welcome to ShopEase 🔥</h1>
+<p>Best Deals Just For You</p>
+</div>
+
+<div class="products">
+<h2>Featured Products</h2>
+
+<div class="product-container">
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Wireless Headphones</h3>
+<p>₹ 4,999</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Smart Watch</h3>
+<p>₹ 7,999</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Running Shoes</h3>
+<p>₹ 5,999</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 ShopEase. All Rights Reserved.</p>
+</footer>
+
+</div>
+
+</body>
+</html>
